@@ -11,7 +11,7 @@
 
 **Articles**: [Best practices/tips](https://medium.com/@tomastrajan/6-best-practices-pro-tips-for-angular-cli-better-developer-experience-7b328bc9db81), [Application Structure LIFT Principle](http://bguiz.github.io/js-standards/angularjs/application-structure-lift-principle/)
 
-**Libraries & stuff**: [Angular Material-components](https://material.angular.io/components/categories), [fxFlex API](https://github.com/angular/flex-layout/wiki/fxFlex-API)
+**Libraries & stuff**: [Angular Material-components](https://material.angular.io/components/categories), [fxFlex API](https://github.com/angular/flex-layout/wiki/fxFlex-API), [Moment.js Documentation](https://momentjs.com/docs/), [Translations Usage](https://github.com/ngx-translate/core#usage)
 ***
 ### Firebase stuff (not reaquired)
 * [Deploying an Angular CLI](https://scotch.io/tutorials/deploying-an-angular-cli-app-to-production-with-firebase)
