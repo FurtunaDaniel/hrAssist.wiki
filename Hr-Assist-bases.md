@@ -10,6 +10,8 @@
 **Structure**:**[Hr Assist inspire by this structure](https://github.com/gothinkster/angular-realworld-example-app)**, [highly scalable folder structure](https://itnext.io/choosing-a-highly-scalable-folder-structure-in-angular-d987de65ec7), [Angular Folder Structure](https://medium.com/@motcowley/angular-folder-structure-d1809be95542) 
 
 **Articles**: [Best practices/tips](https://medium.com/@tomastrajan/6-best-practices-pro-tips-for-angular-cli-better-developer-experience-7b328bc9db81), [Application Structure LIFT Principle](http://bguiz.github.io/js-standards/angularjs/application-structure-lift-principle/)
+
+**Libraries & stuff**: [Angular Material-components](https://material.angular.io/components/categories), [fxFlex API](https://github.com/angular/flex-layout/wiki/fxFlex-API)
 ***
 ### Firebase stuff (not reaquired)
 * [Deploying an Angular CLI](https://scotch.io/tutorials/deploying-an-angular-cli-app-to-production-with-firebase)
