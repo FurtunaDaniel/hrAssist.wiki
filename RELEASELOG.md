@@ -1,4 +1,4 @@
-#RELEASELOG
+### RELEASELOG
 In order to be able to generate RELEASELOG.md you need to save in **.bashrc** file a variable called HR_TOKEN.
 Example:
 
