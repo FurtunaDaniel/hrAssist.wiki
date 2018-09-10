@@ -5,4 +5,5 @@ For some reasons the staging environment doesn't work with any other connection 
 ### Production
 * API url: https://hr.assist.ro:8080/v1
 * API Documentation: https://hr.assist.ro:8080/swagger#/
+
 If you need an account/permissions please let me know.
